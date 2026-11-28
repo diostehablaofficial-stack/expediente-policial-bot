@@ -813,5 +813,20 @@
     "facebook_url": "https://www.facebook.com/1863053371556499",
     "status": "published",
     "processed_at": "2026-11-28 00:50:05"
+  },
+  {
+    "case_code": "EXP_062",
+    "video_id": "VR6zsPBS3Qo",
+    "original_title": "Suspect Ambushes Dallas Police Officer With Rifle During Foot Pursuit",
+    "spanish_title": "¡AGRESIÓN CON ARMA BLANCA! | CASO REAL #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.62_1795907018/EXP_062_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=m4vadUDeZsM",
+    "buffer_post_id": "6b0b5dcd1a50ad405074d267",
+    "instagram_reel_id": "18292850566295145",
+    "instagram_url": "https://www.instagram.com/reel/DgTZD5mBf3M/",
+    "facebook_video_id": "1678267397175452",
+    "facebook_url": "https://www.facebook.com/1678267397175452",
+    "status": "published",
+    "processed_at": "2026-11-28 23:04:45"
   }
 ]

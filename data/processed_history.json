@@ -828,5 +828,20 @@
     "facebook_url": "https://www.facebook.com/1678267397175452",
     "status": "published",
     "processed_at": "2026-11-28 23:04:45"
+  },
+  {
+    "case_code": "EXP_063",
+    "video_id": "zHMfvk_rYSI",
+    "original_title": "Police Rescue Puppy Tossed in Dumpster Inside Trash Bag",
+    "spanish_title": "RESCATE DE CACHORRO EN CONTENEDOR: UN ACTO DE COMPASIÓN #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.63_1795925638/EXP_063_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=-AkhTct8uf0",
+    "buffer_post_id": "6b0ba68a64285fb33760315e",
+    "instagram_reel_id": "18113913431348961",
+    "instagram_url": "https://www.instagram.com/reel/DgT8nPmBOod/",
+    "facebook_video_id": "2093150414696073",
+    "facebook_url": "https://www.facebook.com/2093150414696073",
+    "status": "published",
+    "processed_at": "2026-11-29 04:15:47"
   }
 ]

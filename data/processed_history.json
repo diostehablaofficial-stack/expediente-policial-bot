@@ -843,5 +843,20 @@
     "facebook_url": "https://www.facebook.com/2093150414696073",
     "status": "published",
     "processed_at": "2026-11-29 04:15:47"
+  },
+  {
+    "case_code": "EXP_064",
+    "video_id": "RZeHK8VCSzU",
+    "original_title": "NYPD Officer Fires Three Shots After Woman Advances With Knife",
+    "spanish_title": "¡AGRESIÓN CON ARMA BLANCA! | CASO REAL #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.64_1796112058/EXP_064_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=gJemCh4qikw",
+    "buffer_post_id": "6b0e7ebe2f300add8ec4e9fa",
+    "instagram_reel_id": "17935208526166802",
+    "instagram_url": "https://www.instagram.com/reel/DgZgKcoPIKr/",
+    "facebook_video_id": "1478688153819130",
+    "facebook_url": "https://www.facebook.com/1478688153819130",
+    "status": "published",
+    "processed_at": "2026-12-01 08:02:14"
   }
 ]

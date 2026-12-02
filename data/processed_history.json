@@ -858,5 +858,20 @@
     "facebook_url": "https://www.facebook.com/1478688153819130",
     "status": "published",
     "processed_at": "2026-12-01 08:02:14"
+  },
+  {
+    "case_code": "EXP_065",
+    "video_id": "2Yt6DcFZ7Xg",
+    "original_title": "Florida Woman Tries to Run From Deputies After a Wild Police Chase",
+    "spanish_title": "¡ATAQUE CON VARILLAS METÁLICAS! | CASO REAL #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.65_1796222658/EXP_065_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=byazS_xEP6o",
+    "buffer_post_id": "6b102ec71f21bead79cfbfa0",
+    "instagram_reel_id": "17915999634592248",
+    "instagram_url": "https://www.instagram.com/reel/DgczGrDgF_-/",
+    "facebook_video_id": "1131246739790150",
+    "facebook_url": "https://www.facebook.com/1131246739790150",
+    "status": "published",
+    "processed_at": "2026-12-02 14:45:35"
   }
 ]

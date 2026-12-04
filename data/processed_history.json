@@ -888,5 +888,20 @@
     "facebook_url": "https://www.facebook.com/1116231341469650",
     "status": "published",
     "processed_at": "2026-12-03 19:11:43"
+  },
+  {
+    "case_code": "EXP_067",
+    "video_id": "BXY27dA0HZ4",
+    "original_title": "Off-Duty Chicago Cop Fires 2 Guns at the Same Time",
+    "spanish_title": "OFICIAL DE CHICAGO DISPARA DOS ARMAS A LA VEZ #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.67_1796385042/EXP_067_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=t1jSJWnO5Rg",
+    "buffer_post_id": "6b12a9177c1731ef549f12b8",
+    "instagram_reel_id": "18114917786218773",
+    "instagram_url": "https://www.instagram.com/reel/Dgho1O-vHZ5/",
+    "facebook_video_id": "1230379739553377",
+    "facebook_url": "https://www.facebook.com/1230379739553377",
+    "status": "published",
+    "processed_at": "2026-12-04 11:51:54"
   }
 ]

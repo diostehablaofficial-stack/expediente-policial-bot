@@ -918,5 +918,20 @@
     "facebook_url": "https://www.facebook.com/1935374620778730",
     "status": "published",
     "processed_at": "2026-12-05 00:21:32"
+  },
+  {
+    "case_code": "EXP_069",
+    "video_id": "IdezJ8lrH7Y",
+    "original_title": "Buffalo Police Officers Shoot Man Armed With Two Butcher Knives",
+    "spanish_title": "DISPARO DE POLICÍA EN BUFFALO: HOMBRE ARMADO CON CUCHILLOS #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.69_1796513634/EXP_069_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=_vjjFJI9o2k",
+    "buffer_post_id": "6b149f67b4760ec00e27a76d",
+    "instagram_reel_id": "17921134692260098",
+    "instagram_url": "https://www.instagram.com/reel/DgleGQQtKh8/",
+    "facebook_video_id": "30152097197729352",
+    "facebook_url": "https://www.facebook.com/30152097197729352",
+    "status": "published",
+    "processed_at": "2026-12-05 23:35:15"
   }
 ]

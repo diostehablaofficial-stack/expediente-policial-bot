@@ -933,5 +933,20 @@
     "facebook_url": "https://www.facebook.com/30152097197729352",
     "status": "published",
     "processed_at": "2026-12-05 23:35:15"
+  },
+  {
+    "case_code": "EXP_070",
+    "video_id": "N1e4UB9TcSA",
+    "original_title": "Police Pursuit Leads to Shootout Between LAPD Officers and Armed Suspect",
+    "spanish_title": "¡DISPAROS EN LA RAMPART! | CASO REAL #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.70_1796531581/EXP_070_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=-7NOTz14NAw",
+    "buffer_post_id": "6b14e5818f3fff7d72bbb303",
+    "instagram_reel_id": "18508235077099562",
+    "instagram_url": "https://www.instagram.com/reel/DgmAWVsgvXn/",
+    "facebook_video_id": "1173268668640140",
+    "facebook_url": "https://www.facebook.com/1173268668640140",
+    "status": "published",
+    "processed_at": "2026-12-06 04:34:25"
   }
 ]

@@ -948,5 +948,20 @@
     "facebook_url": "https://www.facebook.com/1173268668640140",
     "status": "published",
     "processed_at": "2026-12-06 04:34:25"
+  },
+  {
+    "case_code": "EXP_071",
+    "video_id": "VH1YTrjh1x8",
+    "original_title": "Officers Try to Negotiate With Armed Man Then Shots Ring Out",
+    "spanish_title": "DISPARO EN EL SÓTANO DE DENVER: OFICIALES EN FUEGO #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.71_1796709206/EXP_071_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=JzmWOFx9oSI",
+    "buffer_post_id": "6b179b5ae9a01f6c1ca32895",
+    "instagram_reel_id": "18082322279725279",
+    "instagram_url": "https://www.instagram.com/reel/DgrTH2xAPne/",
+    "facebook_video_id": "997775472985562",
+    "facebook_url": "https://www.facebook.com/997775472985562",
+    "status": "published",
+    "processed_at": "2026-12-08 05:54:45"
   }
 ]

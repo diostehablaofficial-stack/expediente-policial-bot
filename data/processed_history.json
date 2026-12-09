@@ -963,5 +963,20 @@
     "facebook_url": "https://www.facebook.com/997775472985562",
     "status": "published",
     "processed_at": "2026-12-08 05:54:45"
+  },
+  {
+    "case_code": "EXP_072",
+    "video_id": "QWkVJb3CeY4",
+    "original_title": "NYPD Officers Open Fire After Driver Rams Multiple Vehicles",
+    "spanish_title": "¡EMBESTIDA Y PERSECUCIÓN POLICIAL! | CASO REAL #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.72_1796785244/EXP_072_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=ibvUgiwGnRA",
+    "buffer_post_id": "6b18c46394ff62185633c189",
+    "instagram_reel_id": "18440014198149542",
+    "instagram_url": "https://www.instagram.com/reel/DgtkKHph0-a/",
+    "facebook_video_id": "1839787620672627",
+    "facebook_url": "https://www.facebook.com/1839787620672627",
+    "status": "published",
+    "processed_at": "2026-12-09 03:01:51"
   }
 ]

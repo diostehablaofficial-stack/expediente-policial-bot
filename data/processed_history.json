@@ -1008,5 +1008,20 @@
     "facebook_url": "https://www.facebook.com/1672993710975357",
     "status": "published",
     "processed_at": "2026-12-12 09:02:02"
+  },
+  {
+    "case_code": "EXP_075",
+    "video_id": "TEkbE8TW7iM",
+    "original_title": "Portland Police Shoot Armed Suspect After Officer Is Struck by Gunfire",
+    "spanish_title": "DISPARO EN HALSEY STREET: POLICÍA DE PORTLAND EN ACCIÓN #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.75_1797145841/EXP_075_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=4wmg0WoEdZU",
+    "buffer_post_id": "6b1e44f5576400542860908f",
+    "instagram_reel_id": "17986943364136865",
+    "instagram_url": "https://www.instagram.com/reel/Dg4T75-xZmI/",
+    "facebook_video_id": "2624659628000871",
+    "facebook_url": "https://www.facebook.com/2624659628000871",
+    "status": "published",
+    "processed_at": "2026-12-13 07:12:02"
   }
 ]

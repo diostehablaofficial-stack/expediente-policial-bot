@@ -1023,5 +1023,20 @@
     "facebook_url": "https://www.facebook.com/2624659628000871",
     "status": "published",
     "processed_at": "2026-12-13 07:12:02"
+  },
+  {
+    "case_code": "EXP_076",
+    "video_id": "x83pKW3NS4M",
+    "original_title": "NYPD Officers Exchange Gunfire With Armed Suspect in the Bronx",
+    "spanish_title": "DISPAROS EN EL BRONX: OFICIALES ENFRENTAN A VICTOR SOTO #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.76_1797232630/EXP_076_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=hczDNsxqpHQ",
+    "buffer_post_id": "6b1f97fa5764005428c6a3b0",
+    "instagram_reel_id": "18048161396837315",
+    "instagram_url": "https://www.instagram.com/reel/Dg65krUpHA4/",
+    "facebook_video_id": "1710378483872546",
+    "facebook_url": "https://www.facebook.com/1710378483872546",
+    "status": "published",
+    "processed_at": "2026-12-14 07:19:07"
   }
 ]

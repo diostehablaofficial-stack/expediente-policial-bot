@@ -1068,5 +1068,20 @@
     "facebook_url": "https://www.facebook.com/2044679969514291",
     "status": "published",
     "processed_at": "2026-12-16 08:15:49"
+  },
+  {
+    "case_code": "EXP_079",
+    "video_id": "b824neLxBo0",
+    "original_title": "Illinois Deputy Shoots Man After He Points Gun at Him",
+    "spanish_title": "¡ATAQUE CON VARILLAS METÁLICAS! | CASO REAL #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.79_1797464342/EXP_079_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=km7dOmZ1NdA",
+    "buffer_post_id": "6b23211a5124c03760ec46ce",
+    "instagram_reel_id": "18662547205040459",
+    "instagram_url": "https://www.instagram.com/reel/DhBzbn3TPIs/",
+    "facebook_video_id": "30130778536505938",
+    "facebook_url": "https://www.facebook.com/30130778536505938",
+    "status": "published",
+    "processed_at": "2026-12-16 23:40:26"
   }
 ]

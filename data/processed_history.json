@@ -1083,5 +1083,20 @@
     "facebook_url": "https://www.facebook.com/30130778536505938",
     "status": "published",
     "processed_at": "2026-12-16 23:40:26"
+  },
+  {
+    "case_code": "EXP_080",
+    "video_id": "fPbGFDwd3RI",
+    "original_title": "Man Tries to Grab Officers Gun While Being Escorted to Ambulance and Gets Shot",
+    "spanish_title": "¡EMBESTIDA Y PERSECUCIÓN POLICIAL! | CASO REAL #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.80_1797543395/EXP_080_Short_Vertical.mp4",
+    "youtube_url": null,
+    "buffer_post_id": "6b2455e81944729d888ba181",
+    "instagram_reel_id": "18152575555604098",
+    "instagram_url": "https://www.instagram.com/reel/DhEKRrTyuR2/",
+    "facebook_video_id": "1461659729015078",
+    "facebook_url": "https://www.facebook.com/1461659729015078",
+    "status": "published",
+    "processed_at": "2026-12-17 21:38:10"
   }
 ]

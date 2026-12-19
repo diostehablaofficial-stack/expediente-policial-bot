@@ -1113,5 +1113,20 @@
     "facebook_url": "https://www.facebook.com/1539114674757963",
     "status": "published",
     "processed_at": "2026-12-19 02:55:00"
+  },
+  {
+    "case_code": "EXP_082",
+    "video_id": "h24HFCMkerE",
+    "original_title": "Driver Flees Police and Nearly Runs Down Pedestrians Before Being Shot",
+    "spanish_title": "FUGA IMPACTANTE: CONDUCTOR CHOQUE A PEATONES Y ES DISPARADO #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.82_1797712879/EXP_082_Short_Vertical.mp4",
+    "youtube_url": null,
+    "buffer_post_id": "6b26ebf48853afb10be6e88d",
+    "instagram_reel_id": "18135571795798687",
+    "instagram_url": "https://www.instagram.com/reel/DhJNma4tb7B/",
+    "facebook_video_id": "2277844139771584",
+    "facebook_url": "https://www.facebook.com/2277844139771584",
+    "status": "published",
+    "processed_at": "2026-12-19 20:43:42"
   }
 ]

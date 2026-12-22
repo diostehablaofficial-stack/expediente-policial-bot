@@ -1128,5 +1128,20 @@
     "facebook_url": "https://www.facebook.com/2277844139771584",
     "status": "published",
     "processed_at": "2026-12-19 20:43:42"
+  },
+  {
+    "case_code": "EXP_083",
+    "video_id": "slSGkJWiEA0",
+    "original_title": "Man Catches Fire After Officer Fires Taser at Gas Station",
+    "spanish_title": "HOMBRE ARDE DESPUÉS DE QUE OFICIAL DISPARA TASER EN GASOLINERA #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.83_1797978976/EXP_083_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=7XRoqf4zhdg",
+    "buffer_post_id": "6b2afb65a7f3c175859953b6",
+    "instagram_reel_id": "17893819263479664",
+    "instagram_url": "https://www.instagram.com/reel/DhRJA7kN74A/",
+    "facebook_video_id": "2129976501043047",
+    "facebook_url": "https://www.facebook.com/2129976501043047",
+    "status": "published",
+    "processed_at": "2026-12-22 22:37:31"
   }
 ]

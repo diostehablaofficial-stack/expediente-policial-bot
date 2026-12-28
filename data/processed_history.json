@@ -1173,5 +1173,20 @@
     "facebook_url": "https://www.facebook.com/3284153341788071",
     "status": "published",
     "processed_at": "2026-12-26 21:12:53"
+  },
+  {
+    "case_code": "EXP_086",
+    "video_id": "TVXrWAfunOI",
+    "original_title": "Police Officer Shoots Man Who Charges at Her With a Hatchet",
+    "spanish_title": "OFICIAL DISPARA A HOMBRE QUE CARGA CON HACHUCHA EN NEWARK #Shorts",
+    "video_url": "https://github.com/diostehablaofficial-stack/expediente-policial-bot/releases/download/v1.0.86_1798429145/EXP_086_Short_Vertical.mp4",
+    "youtube_url": "https://www.youtube.com/watch?v=m01TgrR4wMo",
+    "buffer_post_id": "6b31d9dfcd21efd262e04313",
+    "instagram_reel_id": "18123907376334785",
+    "instagram_url": "https://www.instagram.com/reel/Dhejo9aggHo/",
+    "facebook_video_id": "1044572545360617",
+    "facebook_url": "https://www.facebook.com/1044572545360617",
+    "status": "published",
+    "processed_at": "2026-12-28 03:40:01"
   }
 ]
